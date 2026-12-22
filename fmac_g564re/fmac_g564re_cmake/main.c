@@ -219,11 +219,12 @@ int main(void) {
       fmac_status = HAL_FMAC_WriteX1(hfmac_iir, &x_q15, 1, HAL_MAX_DELAY);
       fmac_status = HAL_FMAC_ReadY(hfmac_iir, &y_q15, 1, FMAC_TIMEOUT);
 
-      // https: // serialplotter.io/
+      // serialplotter.io
 #ifdef SOFTWARE_RESPONSE
-      VcpTxDataSize = sprintf((char *)VcpTxData,
-                              "Core (SW) response: %02f, FMAC (HW) response: %02f\r\n",
-                              IterateResponse(x), q15_to_float(y_q15));
+      VcpTxDataSize =
+          sprintf((char *)VcpTxData,
+                  "Core (SW) response: %02f, FMAC (HW) response: %02f\r\n",
+                  IterateResponse(x), q15_to_float(y_q15));
       HAL_UART_Transmit(hlpuart1_vcp, VcpTxData, VcpTxDataSize, HAL_MAX_DELAY);
 #else
       VcpTxDataSize = sprintf((char *)VcpTxData, "FMAC response: %02f\r\n",

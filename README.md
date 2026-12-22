@@ -14,7 +14,7 @@ Don't worry. Just open the .ioc2 file in STM32CubeMX2 and hit the yellow button 
 
 # PLAY (Programmable Logic ArraY) peripheral
 
-![STM32G564RE PLAY peripheral in action](stm32g5_peripherals_g564re/tree/main/play_g564re/Assets/Images/play_peripheral_at_play.JPG)
+![STM32G564RE PLAY peripheral in action](/play_g564re/Assets/Images/play_peripheral_at_play.JPG)
 
 * [Demo by 0xBU](https://github.com/ufnalski/stm32g5_peripherals_g564re/tree/main/play_g564re)
 * [HAL PLAY Overview](https://dev.st.com/stm32cube-docs/stm32g5xx-hal-drivers/2.0.0/en/docs/drivers/hal_drivers/play/hal_play_overview.html) (STMicroelectronics)
@@ -26,7 +26,7 @@ Don't worry. Just open the .ioc2 file in STM32CubeMX2 and hit the yellow button 
 
 # FMAC (Filter Math ACcelerator) peripheral
 
-![STM32G564RE FMAC peripheral in action](stm32g5_peripherals_g564re/tree/main/fmac_g564re/Assets/Images/stm32_fmac_iir_filter_response.JPG)
+![STM32G564RE FMAC peripheral in action](/fmac_g564re/Assets/Images/stm32_fmac_iir_filter_response.JPG)
 
 * [Demo by 0xBU](https://github.com/ufnalski/stm32g5_peripherals_g564re/tree/main/fmac_g564re)
 * [STM32G4 - FMAC](https://www.st.com/resource/en/product_training/STM32G4-Peripheral-Filter_Math_Accelerator_FMAC.pdf) (STMicroelectronics)
