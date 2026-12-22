@@ -1,0 +1,26 @@
+/Assets/Docs/
+/Assets/Images/HighRes/
+/crypto_01_basics_g564re/
+/crypto_02_pka_saes_g564re/
+
+# STM32CubeIDE for VS Code
+*_g564re/*_g564re_cmake/.settings/
+*_g564re/*_g564re_cmake/.vscode/
+*_g564re/*_g564re_cmake/arch/
+*_g564re/*_g564re_cmake/build/
+*_g564re/*_g564re_cmake/cmake/
+*_g564re/*_g564re_cmake/generated/
+*_g564re/*_g564re_cmake/stm32g5xx_dfp/
+*_g564re/*_g564re_cmake/stm32g5xx_drivers/
+*_g564re/*_g564re_cmake/user_modifiable/
+*_g564re/*_g564re_cmake/utilities/
+*_g564re/*_g564re_cmake/.clangd
+*_g564re/*_g564re_cmake/CMakePresets.JSON
+
+# User files
+*_g564re/Assets/Tools/
+*_g564re/Assets/Videos/
+*_g564re/Assets/Docs/
+*_g564re/Assets/Arduino/
+*_g564re/Assets/Libs/
+*_g564re/Assets/Images/HighRes/
